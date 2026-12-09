@@ -68,11 +68,5 @@ def enviar_aprs(trama_wx):
         print(f"[{time.strftime('%H:%M:%S')}] Enviado con éxito: {paquete.strip()}")
 
 if __name__ == "__main__":
-    print(f"Iniciando estación meteorológica APRS para {CALLSIGN}...")
-    while True:
-        try:
-            trama = obtener_clima()
-            enviar_aprs(trama)
-        except Exception as e:
-            print(f"[{time.strftime('%H:%M:%S')}] Error: {e}")
-        time.sleep(INTERVALO_MINUTOS * 60)
+    trama = obtener_clima()
+    enviar_aprs(trama)
