@@ -6,7 +6,7 @@ import json
 # ================= CONFIGURACIÓN =================
 CALLSIGN = "LU2HNC-13"
 PASSCODE = "17340"
-LATITUD = -31.0232
+LATITUD = -31.0230
 LONGITUD = -64.0601
 CIUDAD = "Colonia+Caroya,Argentina"
 COMENTARIO = "LU2HNC METEOROLOGÍA - Colonia Caroya"
