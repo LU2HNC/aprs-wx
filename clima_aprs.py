@@ -9,7 +9,7 @@ PASSCODE = "17340"
 LATITUD = -31.0232
 LONGITUD = -64.0601
 CIUDAD = "Colonia+Caroya,Argentina"
-COMENTARIO = "Estacion WX Virtual - Colonia Caroya"
+COMENTARIO = "LU2HNC METEOROLOGÍA - Colonia Caroya"
 INTERVALO_MINUTOS = 10
 # =================================================
 
